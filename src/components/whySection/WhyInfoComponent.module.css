@@ -1,0 +1,25 @@
+.whyPartText {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.partTitle {
+    font-size: 35px;
+}
+
+.partSubtitle {
+    font-size: 16px;
+    color: rgba(25, 25, 28, 0.7);
+    white-space: pre-line;
+}
+
+.partBtn {
+    color: #19191c;
+    border-width: 1px;
+    box-shadow: inset 0px 0px 0px 1px rgba(25, 25, 28, 0.3);
+}
+
+.partBtn:hover {
+    background-color: rgba(25, 25, 28, 0.1);
+}

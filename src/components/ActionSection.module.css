@@ -1,0 +1,41 @@
+.actionSection {
+    background: #7f52ff
+        radial-gradient(
+            89.53% 145.96% at 0.34% 100.79%,
+            #ef4857 0%,
+            #de4970 17.58%,
+            #b44db0 50.31%,
+            #7f52ff 97.03%
+        );
+    color: #fff;
+    padding: 96px 0;
+}
+
+.actionContainer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 22px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.actionText {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+}
+
+.actionTitle {
+    font-size: 72px;
+}
+
+.actionBtn {
+    background-color: #fff;
+    color: #19191c;
+}
+
+.actionBtn:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}

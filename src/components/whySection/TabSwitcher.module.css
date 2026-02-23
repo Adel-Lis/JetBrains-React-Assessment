@@ -1,0 +1,74 @@
+.container {
+    width: 100%;
+}
+
+.tabBar {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    gap: 0;
+    position: relative;
+}
+
+.tab {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #666;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 8px 16px;
+    margin-bottom: -1px;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.tab.active {
+    color: #167dff;
+    font-weight: 600;
+}
+
+.indicator {
+    position: absolute;
+    bottom: -1px;
+    height: 2px;
+    background-color: #7f52ff;
+    transition:
+        left 0.25s ease,
+        width 0.25s ease;
+    pointer-events: none;
+}
+
+.codeBox {
+    margin-top: 16px;
+    background: #f7f7f7;
+    border-radius: 0 0 6px 6px;
+    padding: 24px 28px;
+    min-height: 260px;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.codeBox pre {
+    margin: 0;
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+    font-size: 13.5px;
+    line-height: 1.7;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+.codeContent {
+    display: block;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

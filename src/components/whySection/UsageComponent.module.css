@@ -1,0 +1,73 @@
+.wrapper {
+    margin-top: 16px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+}
+
+.sortBtn {
+    background: #fff;
+    border: 1px solid #d0d0d0;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #19191c;
+    transition: background 0.15s;
+}
+
+.sortBtn:hover {
+    background: #f0f0f0;
+}
+
+.sortBtn.active {
+    background: #19191c;
+    color: #fff;
+    border-color: #19191c;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.box {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.box:hover {
+    border-color: #19191c;
+}
+
+.logoRow {
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    max-height: 36px;
+    max-width: 160px;
+    object-fit: contain;
+    object-position: left;
+}
+
+.description {
+    font-size: 15px;
+
+    color: rgba(25, 25, 28, 0.7);
+    margin: 0;
+    line-height: 1.5;
+}

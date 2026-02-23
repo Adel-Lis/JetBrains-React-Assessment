@@ -1,0 +1,28 @@
+.whySection {
+    background-color: #fff;
+    color: #19191c;
+    padding-top: 96px;
+}
+
+.whyContainer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+.whyTitle {
+    font-size: 72px;
+}
+
+.whiteSpace {
+    padding: 96px 0;
+}
+
+.whyParts {
+    margin-top: 96px;
+    display: grid;
+    gap: 32px;
+    grid-template-columns: 35% 65%;
+    align-items: start;
+}

@@ -1,0 +1,34 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 96px 32px;
+}
+
+.title {
+    font-family: "Inter", serif;
+    font-weight: 600;
+    font-size: 70px;
+    line-height: 72px;
+}
+
+.subsection {
+    padding-top: 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+}
+
+.subtitle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.subtitle .text {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.featureLinks {
+    margin-top: 16px;
+}

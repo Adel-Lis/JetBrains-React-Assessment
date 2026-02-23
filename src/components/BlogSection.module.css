@@ -1,0 +1,53 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 96px 22px;
+}
+
+.title {
+    font-size: 43px;
+}
+
+.imageLink {
+    margin-top: 32px;
+}
+
+.image {
+    width: 100%;
+}
+
+.links {
+    margin-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.blogBox {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    flex: 1;
+}
+
+.source {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+}
+
+.blog {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.blog:hover {
+    color: #27282c;
+    background-size: 100% 100%;
+}
+
+.blogBtn {
+    align-self: center;
+    margin-top: 32px;
+}

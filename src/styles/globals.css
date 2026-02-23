@@ -1,0 +1,78 @@
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* BUTTON DESIGN */
+.btn {
+    padding: 12px 32px;
+    border-width: 0;
+    font-size: 19px;
+    color: #fff;
+    border-radius: 500px;
+
+    z-index: 1;
+    display: inline-block;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+    text-decoration: none;
+    background: transparent;
+    transition:
+        color 100ms,
+        background-color 100ms,
+        border-color 100ms;
+}
+
+.primary {
+    background-color: #167dff;
+}
+
+.secondary {
+    border-width: 1px;
+    box-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.2);
+}
+
+.primary:hover {
+    background-color: rgba(22, 125, 255, 0.9);
+}
+
+.secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ANIMATION DESIGN */
+.colorSlide {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline;
+    position: relative;
+
+    background-image: linear-gradient(to top, #fff, #fff);
+    background-size: 100% 1px;
+    background-position: left bottom;
+    background-repeat: no-repeat;
+
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+
+    transition:
+        background-size 0.25s ease,
+        color 0.25s ease;
+}
+
+.colorSlide:hover {
+    color: #27282c;
+    background-size: 100% 115%;
+}
+
+/* STANDARD SPACING */
+.vertical-flex {
+    display: flex;
+    flex-direction: column;
+}
