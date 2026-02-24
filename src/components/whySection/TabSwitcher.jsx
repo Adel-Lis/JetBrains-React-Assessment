@@ -30,6 +30,7 @@ function TabSwitcher() {
                 left: el.offsetLeft,
                 width: el.offsetWidth,
             });
+            el.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
         }
     }, [activeIdx]);
 

@@ -34,3 +34,19 @@
     font-weight: 400;
     line-height: 24px;
 }
+
+@media (max-width: 1024px) {
+    .box {
+        grid-column: span 6;
+    }
+}
+
+@media (max-width: 630px) {
+    .container {
+        margin-top: 32px;
+    }
+
+    .box {
+        grid-column: span 12;
+    }
+}

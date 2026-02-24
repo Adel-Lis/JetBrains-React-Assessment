@@ -56,3 +56,49 @@
     color: rgba(255, 255, 255, 0.95);
     background-color: rgba(255, 255, 255, 0.05);
 }
+
+@media (max-width: 630px) {
+    .navGrid {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: #27282c;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        padding: 8px 0 16px;
+        gap: 0;
+        margin-right: 0;
+        z-index: 200;
+    }
+
+    .navOpen {
+        display: flex;
+    }
+
+    .linkWrapper {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .links {
+        padding: 0 24px;
+        line-height: 50px !important;
+    }
+
+    .dropdown {
+        position: static;
+        background-color: rgba(255, 255, 255, 0.04);
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 4px 0 8px 0;
+        min-width: unset;
+        z-index: auto;
+    }
+
+    .dropdownLink {
+        padding: 8px 36px;
+    }
+}

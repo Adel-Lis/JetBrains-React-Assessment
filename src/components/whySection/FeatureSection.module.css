@@ -26,3 +26,43 @@
     grid-template-columns: 35% 65%;
     align-items: start;
 }
+
+@media (max-width: 1024px) {
+    .whyTitle {
+        font-size: 52px;
+    }
+
+    .whyParts {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 64px;
+    }
+
+    .whyParts img {
+        max-width: 75%;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 630px) {
+    .whySection {
+        padding-top: 64px;
+    }
+
+    .whyTitle {
+        font-size: 36px;
+    }
+
+    .whyParts {
+        margin-top: 48px;
+        gap: 24px;
+    }
+
+    .whyParts img {
+        max-width: 70%;
+    }
+
+    .whiteSpace {
+        padding: 64px 0;
+    }
+}

@@ -1,6 +1,6 @@
 import banner from "../assets/images/index/banners/kotlin-1.6.20.png";
+import bannerMobile from "../assets/images/index/banners/kotlin-1.6.20-mobile.png";
 import styles from "./BlogSection.module.css";
-// import bannerMobile from "../assets/images/index/banners/kotlin-1.6.20-mobile.png"
 
 function BlogSection() {
     const news = [
@@ -34,11 +34,14 @@ function BlogSection() {
                 className={styles.imageLink}
                 href="https://blog.jetbrains.com/kotlin/2022/04/kotlin-1-6-20-released/?_gl=1*7p5wr4*_gcl_au*MTE0ODA3MDQzNy4xNzcxNjY1OTIx*_ga*OTQ0MDkxMjUyLjE3NzE2NjU5MjE.*_ga_9J976DJZ68*czE3NzE3NTE2MDUkbzQkZzAkdDE3NzE3NTE2MDUkajYwJGwwJGgw"
             >
-                <img
-                    className={styles.image}
-                    src={banner}
-                    alt="Kotlin banner"
-                />
+                <picture>
+                    <source media="(min-width: 630px)" srcSet={banner} />
+                    <img
+                        className={styles.image}
+                        src={bannerMobile}
+                        alt="Kotlin banner"
+                    />
+                </picture>
             </a>
 
             <div className={styles.links}>

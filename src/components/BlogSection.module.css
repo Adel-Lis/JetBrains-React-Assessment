@@ -51,3 +51,24 @@
     align-self: center;
     margin-top: 32px;
 }
+
+@media (max-width: 1024px) {
+    .title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 630px) {
+    .container {
+        padding: 64px 22px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 24px;
+    }
+}

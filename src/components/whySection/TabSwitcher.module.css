@@ -1,5 +1,6 @@
 .container {
     width: 100%;
+    min-width: 0;
 }
 
 .tabBar {
@@ -7,6 +8,7 @@
     border-bottom: 1px solid #e0e0e0;
     gap: 0;
     position: relative;
+    overflow-x: auto;
 }
 
 .tab {
@@ -47,7 +49,7 @@
     min-height: 260px;
     width: 100%;
     box-sizing: border-box;
-    overflow: hidden;
+    overflow-x: auto;
 }
 
 .codeBox pre {
@@ -55,7 +57,6 @@
     font-family: "JetBrains Mono", "Fira Code", monospace;
     font-size: 13.5px;
     line-height: 1.7;
-    overflow-x: auto;
     white-space: pre;
 }
 
@@ -70,5 +71,12 @@
     }
     to {
         opacity: 1;
+    }
+}
+
+@media (max-width: 630px) {
+    .codeBox {
+        padding: 16px;
+        min-height: 180px;
     }
 }

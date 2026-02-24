@@ -18,9 +18,9 @@ const navLinks = [
     { label: "Play", link: "#" },
 ];
 
-function NavLinks() {
+function NavLinks({ isOpen }) {
     return (
-        <nav className={styles.navGrid}>
+        <nav className={`${styles.navGrid} ${isOpen ? styles.navOpen : ""}`}>
             {navLinks.map((l) => (
                 <LinkComponent
                     key={l.label}

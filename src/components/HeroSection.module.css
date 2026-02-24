@@ -32,3 +32,27 @@
 .featureLinks {
     margin-top: 16px;
 }
+
+@media (max-width: 1024px) {
+    .title {
+        font-size: 52px;
+        line-height: 56px;
+    }
+}
+
+@media (max-width: 630px) {
+    .container {
+        padding: 64px 24px;
+    }
+
+    .title {
+        font-size: 38px;
+        line-height: 44px;
+    }
+
+    .subsection {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}

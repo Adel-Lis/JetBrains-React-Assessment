@@ -39,3 +39,27 @@
 .actionBtn:hover {
     background-color: rgba(255, 255, 255, 0.8);
 }
+
+@media (max-width: 1024px) {
+    .actionSection {
+        padding: 72px 0;
+    }
+
+    .actionTitle {
+        font-size: 52px;
+    }
+}
+
+@media (max-width: 630px) {
+    .actionSection {
+        padding: 56px 0;
+    }
+
+    .actionTitle {
+        font-size: 38px;
+    }
+
+    .actionContainer {
+        gap: 32px;
+    }
+}

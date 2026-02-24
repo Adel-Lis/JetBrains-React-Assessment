@@ -110,3 +110,40 @@
     font-size: 13px;
     white-space: nowrap;
 }
+
+@media (max-width: 1024px) {
+    .footer {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "social"
+            "nav"
+            "logo"
+            "text";
+    }
+
+    .logo {
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 630px) {
+    .footer {
+        padding: 24px 16px;
+    }
+
+    .socialModule {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .socialTitle {
+        margin-right: 0;
+    }
+
+    .bottomRow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
